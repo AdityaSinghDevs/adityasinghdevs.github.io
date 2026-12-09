@@ -28,7 +28,7 @@ contact: >
 
 # Pages shown in navbar
 nav_pages:
-  # - name: about
+  - name: about
   - name: projects     # Add this one!
   - name: blogs
   - name: publications

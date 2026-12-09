@@ -25,6 +25,31 @@ permalink: /about/
 
 <p>Alongside this, I've found an equally strong inclination towards bringing people together and building things beyond myself, which led me to help establish and lead Advait, the AI community at my college, growing it past over hundreds of members and building a culture of learning, research, collaboration and technical development. Building teams, establishing work divisions and creating an environment where people could take ownership and grow together taught me a great deal about leadership and collective endeavour. Today, I approach this whole AI landscape with a considerably more grounded perspective, with a deeper appreciation for mathematical foundations, engineering complexity and experimental rigour, while remaining just as fascinated by the questions that first drew me towards it. I'm still learning, and still working out where the most meaningful opportunities lie. The next chapters are about mastering the fundamentals, doing serious research, finding like-minded people and eventually building something that contributes meaningfully to the field and, hopefully one day, to humanity at large. I want to be someone who didn't merely follow the evolution of technology, but helped shape it, through research, leadership and the willingness to pursue difficult questions even when the answers aren't immediately apparent.</p>
 
+## What I'm looking for
+
+Right now, I'm looking for a <strong>research internship</strong>, ideally one close to the questions I write about on this site: a <em>fellowship that pays properly</em>, a research lab building something real, or a startup working close to the metal. I'm open to other corners of AI research too, and an <strong>AI engineering internship</strong> works just as well if the problems are good. I graduate in 2027, so over the next 8 to 12 months I'm aiming for a <strong>well-paid full-time role</strong> of the same kind. I'm happy to work remotely if the work and the pay justify it, though I'd love the experience of an actual office in India or abroad.
+
+What I bring is stubborn dedication, a questioning streak and a sharp eye for what's quietly broken, which is most of what this site documents. I'd love to hear from <strong>researchers</strong> who want to critique my work or talk through the areas I've spent time in, from <strong>students</strong> who want a perspective that isn't one Google search away, and from <strong>recruiters, founders</strong> and anyone who can open the next door. <em>Generic outreach and anything scam-shaped will, regrettably, go unread.</em>
+
+The best way to reach me is <a href="https://www.linkedin.com/in/aditya-pratap-singh25/">LinkedIn</a> or <a href="mailto:adityasingh.devs@gmail.com">email</a>, and <a href="https://github.com/AdityaSinghDevs">GitHub</a> works for anything code-shaped.
+
+## My work, and how I work
+
+My research sits where mechanistic interpretability meets identity and behaviour, run on small open models and free compute, which keeps me honest about what I can claim. In <a href="https://adityasinghdevs.github.io/work/at-the-threshold.html"><strong>At the Threshold</strong></a>, I trained a 25-million-parameter character-level transformer (<a href="https://github.com/AdityaSinghDevs/nanolens"><strong>NanoLens</strong></a>, inspired by Karpathy's nanoGPT), mapped all 64 of its attention heads into six circuit types, and cross-checked the result against hidden-state geometry to locate a computational threshold at Layer 3. In <a href="https://adityasinghdevs.github.io/work/proteus.html"><strong>Proteus</strong></a>, I asked whether a model steered out of saying "I'm being tested" still believes it, and found the apparent surviving belief was most likely a bias introduced by the steering itself. In <em>Mirror, Not Mask</em>, currently under submission to a venue, I tested whether what a model says about its persona tracks the geometry of its activations, across three models from two families.
+
+I'm an engineer at heart, too. <a href="https://github.com/AdityaSinghDevs/tesseract"><strong>Tesseract</strong></a> is a text-to-3D inference system with async FastAPI serving and a benchmarking study (published in <a href="https://pub.towardsai.net/treating-ml-inference-as-a-system-not-a-function-call-0935e9781931">Towards AI</a>) that found a 330× CPU-to-GPU gap. I've also worked on Intel's <strong>OpenVINO</strong> ecosystem, and I'm now building <strong>Tapeloom</strong>, a NumPy-only autograd engine for transformers where every backward pass is derived by hand and checked against PyTorch. It makes no speed claims, which is the most honest benchmark I could think of.
+
+I'm equal parts <strong>perfectionist</strong> and <strong>stubborn</strong>, with curiosity doing most of the driving. I read the literature properly and trace every citation to its source, then assume my clean result is probably wrong: I build the placebo before the claim, sanity-check my own tooling, and list every alternative explanation I can think of before anyone else does. The failures go on the page next to the findings. I'd rather make a smaller claim that survives questioning than a bigger one that doesn't, and I'm happy to be argued out of anything the evidence doesn't support, though it does take evidence. It's a slow way to do research. It's also the only one I trust.
+
+
+## Beyond the terminal
+
+My taste in music changes with whatever I'm doing. Deep work and reading get <strong>classical</strong>, mostly violin (Paganini, Vivaldi, Mozart, Mahler), or <em>grungy old-school Radiohead</em> when I want the walls to feel closer. Coding sessions run on old-school hip hop and Bollywood mush. The gym gets Black Sabbath and Metallica, and anything involving travel or aimless wandering belongs to Kanye, Travis Scott, Eminem and Tyler. Yes, it's a lot of range. No, I won't be taking questions.
+
+I've been <strong>sketching and painting for almost twenty years</strong>, entirely self-taught, and I'm drawn to abstract art that has a personality: pieces that keep unfolding the longer you stare, and that make the effort look effortless. My other great leisure obsession is <strong>horror cinema</strong>. I've watched 80-plus films from the US, Indonesia, Russia, the Netherlands, Thailand, Japan, Korea, Argentina and ofc India, you name it! and I'm still not tired of being unsettled.
+
+The philosophical rabbit holes are the deepest ones. I've swung from the nihilism of <strong>Schopenhauer</strong> and <strong>Mainländer</strong> to <strong>Nietzsche's</strong> will to power and his view of suffering, found a different kind of peace in <strong>Dostoevsky</strong> and <strong>Machiavelli</strong>, and leaned on <strong>Camus's</strong> absurdism when things got hard. Nietzsche is the one who stuck. It's also not an accident that my first transformer was trained on Dostoevsky: some of us really do take our hobbies to work.
+
 <style>
 .about-hero {
   display: grid;
@@ -34,9 +59,13 @@ permalink: /about/
   margin-top: 40px;
   margin-bottom: 40px;
 }
+.about-image {
+  margin-top: 60px;
+}
 .about-image img {
   width: 100%;
   height: auto;
+  min-height: 600px;
   border-radius: 16px;
   object-fit: cover;
   max-width: 400px;
@@ -58,18 +87,24 @@ permalink: /about/
 #gridid h2 {
   font-family: 'Alegreya', Georgia, 'Times New Roman', serif;
 }
-@media (max-width: 900px) {
+#gridid a {
+  color: #3498db;
+}
+[data-theme="dark"] #gridid a {
+  color: #5dade2;
+}
+@media (max-width: 1100px) {
   .about-hero {
     grid-template-columns: 1fr;
   }
   .about-image {
-    max-width: 300px;
+    max-width: 400px;
     margin: 0 auto;
   }
 }
 @media (max-width: 600px) {
   .about-image {
-    max-width: 250px;
+    max-width: 300px;
   }
 }
 </style>
@@ -121,7 +156,7 @@ My projects range from drone-vs-bird classifiers using micro-Doppler radar signa
 ### Leadership
 Currently Deputy Vice President of Advait (AI Society, VIPS-TC) where I host events, hackathons, and contribute to building an AI culture that goes beyond buzzwords. -->
 
-### Contact
+<!-- ### Contact
 - 📧 [Email](mailto:adityasingh.devs@gmail.com)
 - 💻 [GitHub](https://github.com/AdityaSinghDevs)
 - 🔗 [LinkedIn](https://www.linkedin.com/in/aditya-pratap-singh25/)
@@ -129,4 +164,4 @@ Currently Deputy Vice President of Advait (AI Society, VIPS-TC) where I host eve
 
 ---
 
-Let’s build something meaningful — or at least get the accuracy above 94%.
+Let’s build something meaningful — or at least get the accuracy above 94%. -->

@@ -199,8 +199,11 @@ last_updated: 2026-12-10
       <a href="mailto:adityasingh.devs@gmail.com" aria-label="Email">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
       </a>
-      <a href="https://x.com/AdityaDunksDev" target="_blank" rel="noopener noreferrer" aria-label="X">
+      <a href="https://x.com/emberveils" target="_blank" rel="noopener noreferrer" aria-label="X">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>
+      </a>
+      <a href="https://orcid.org/0009-0007-5200-1215" target="_blank" rel="noopener noreferrer" aria-label="ORCID">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1b2401"/><text x="12" y="16" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#fff">iD</text></svg>
       </a>
     </div>
 
@@ -251,7 +254,7 @@ last_updated: 2026-12-10
         </a>
         -->
       </div>
-      <p class="ap-more"><a href="{{ site.baseurl }}/work/">All work →</a> <a href="{{ site.baseurl }}/projects/">More projects →</a></p>
+      <p class="ap-more"><a href="{{ site.baseurl }}/work/">All work →</a> <a href="{{ site.baseurl }}/projects/">More projects →</a> <a href="https://doi.org/10.5281/zenodo.21812447" target="_blank" rel="noopener noreferrer">Preprint on Zenodo ↗</a></p>
     </section>
 
     <section id="journey">

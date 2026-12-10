@@ -279,10 +279,10 @@ last_updated: 2026-12-10
 
 <div class="hp-close">
   <p>Open to research and AI engineering internships, remote or in India.</p>
-  <div class="hp-links">
+  <!-- <div class="hp-links">
     <a href="mailto:adityasingh.devs@gmail.com">Email</a>
     <a href="https://www.linkedin.com/in/aditya-pratap-singh25/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-    <a href="{{ site.baseurl }}/files/resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+    <a href="{{ site.baseurl }}/files/resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a> -->
   </div>
 </div>
 

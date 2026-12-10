@@ -118,6 +118,57 @@ last_updated: 2026-12-10
 @media print{
   .ap-top{display:none}
 }
+
+/* ---- Vibe patch: match the site's serif look, softer surfaces ---- */
+.ap-page{font-family:'Alegreya',Georgia,'Times New Roman',serif}
+.ap-page button{font-family:inherit}
+
+@supports (color: color-mix(in srgb, red, blue)){
+  .ap-page{
+    --ap-surface:color-mix(in srgb,currentColor 3%,transparent);
+    --ap-border:color-mix(in srgb,currentColor 15%,transparent);
+  }
+}
+
+.ap-main p{font-size:1.2rem;line-height:1.65}
+.ap-main h1{font-size:2.4rem;font-weight:600}
+.ap-main h2{font-size:2.1rem;font-weight:600}
+.ap-main h3.ap-sub{font-size:1.4rem;font-weight:600}
+
+.ap-open-title{font-size:1.05rem}
+.ap-open-sub{font-size:.98rem}
+.ap-toc-label{font-size:.78rem}
+.ap-toc a{font-size:1.02rem}
+.ap-chip{font-size:.8rem}
+.ap-card-title{font-size:1.2rem}
+.ap-card-text{font-size:1rem}
+.ap-card-cta{font-size:.95rem}
+.ap-main .ap-more{font-size:1.05rem}
+.ap-main .ap-eyebrow{font-size:.8rem}
+.ap-main .ap-email{font-size:1.3rem}
+.ap-main .ap-contact-links{font-size:1.05rem}
+.ap-copy{font-size:.95rem}
+.ap-main .ap-updated{font-size:.95rem}
+
+.ap-btn{border-width:1px;border-radius:8px;font-weight:600;font-size:1rem}
+.ap-btn-block{height:42px}
+
+/* with an odd number of cards, let the last one span the row (no empty slot) */
+.ap-card:last-child:nth-child(odd){grid-column:1/-1}
+
+/* contact card: single column now that the resume button is going */
+.ap-contact{grid-template-columns:1fr}
+
+@media (max-width:959px){
+  .ap-main p{font-size:1.125rem}
+  .ap-main h1{font-size:2rem}
+  .ap-main h2{font-size:1.75rem}
+  .ap-toc a{font-size:.95rem}
+}
+
+.ap-open-sub{text-wrap:balance}
+
+.ap-photo{box-shadow:0 6px 18px rgba(0,0,0,.10);margin-bottom:4px}
 </style>
 
 <div class="ap-page">
@@ -127,8 +178,7 @@ last_updated: 2026-12-10
 
     <div class="ap-open">
       <p class="ap-open-title"><span class="ap-dot" aria-hidden="true"></span>Open to internships</p>
-      <p class="ap-open-sub">Research &amp; AI engineering · remote or India</p>
-      <!-- Add when you know your window: <p class="ap-open-sub">Available from JUNE 2027</p> -->
+      <p class="ap-open-sub">Research &amp; AI engineering · Remote or India</p> <p class="ap-open-sub"><i>Available from January 2027</i></p>
     </div>
 
     <nav class="ap-toc" aria-label="On this page">
@@ -220,17 +270,17 @@ last_updated: 2026-12-10
     <section id="contact">
       <h2>What I’m looking for</h2>
       <p>Right now, I’m looking for a <strong>research internship</strong>, ideally one close to the questions I write about on this site: a <em>fellowship that pays properly</em>, a research lab building something real, or a startup working close to the metal. I’m open to other corners of AI research too, and an <strong>AI engineering internship</strong> works just as well if the problems are good. I graduate in 2027, so over the next 8 to 12 months I’m aiming for a <strong>well-paid full-time role</strong> of the same kind. I’m happy to work remotely if the work and the pay justify it, though I’d love the experience of an actual office in India or abroad.</p>
-      <p>What I bring is stubborn dedication, a questioning streak and a sharp eye for what’s quietly broken, which is most of what this site documents. I’d love to hear from <strong>researchers</strong> who want to critique my work or talk through the areas I’ve spent time in, from <strong>students</strong> who want a perspective that isn’t one Google search away, and from <strong>recruiters, founders</strong> and anyone who can open the next door. <em>Generic outreach and anything scam-shaped will, regrettably, go unread.</em></p>
+      <p>What I bring is relentless dedication, a questioning streak and a sharp eye for what’s quietly broken, which is most of what this site documents. I’d love to hear from <strong>researchers</strong> who want to critique my work or talk through the areas I’ve spent time in, from <strong>students</strong> who want a perspective that isn’t one Google search away, and from <strong>recruiters, founders</strong> and anyone who can open the next door. <em>Generic outreach and anything scam-shaped will, regrettably, go unread.</em></p>
       <p>The best way to reach me is <a href="https://www.linkedin.com/in/aditya-pratap-singh25/" target="_blank" rel="noopener noreferrer">LinkedIn</a> or <a href="mailto:adityasingh.devs@gmail.com">email</a>, and <a href="https://github.com/AdityaSinghDevs" target="_blank" rel="noopener noreferrer">GitHub</a> works for anything code-shaped.</p>
 
       <div class="ap-contact">
         <div>
-          <p class="ap-eyebrow">Best way to reach me</p>
+          <p class="ap-eyebrow">Email</p>
           <p class="ap-email"><span id="ap-email-text">adityasingh.devs@gmail.com</span> <button type="button" class="ap-copy" id="ap-copy">Copy</button></p>
           <span class="ap-sr" id="ap-copy-status" aria-live="polite"></span>
-          <p class="ap-contact-links"><a href="https://www.linkedin.com/in/aditya-pratap-singh25/" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="https://github.com/AdityaSinghDevs" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+          <p class="ap-contact-links"><a href="https://www.linkedin.com/in/aditya-pratap-singh25/" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="https://github.com/AdityaSinghDevs" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="{{ site.baseurl }}/files/resume.pdf" target="_blank" rel="noopener noreferrer">Resume (PDF)</a></p>
         </div>
-        <a class="ap-btn" href="{{ site.baseurl }}/files/resume.pdf" target="_blank" rel="noopener noreferrer">Download resume</a>
+        <!-- <a class="ap-btn" href="{{ site.baseurl }}/files/resume.pdf" target="_blank" rel="noopener noreferrer">Download resume</a> -->
       </div>
 
       <p class="ap-updated">Last updated {{ page.last_updated | date: "%B %Y" }}</p>

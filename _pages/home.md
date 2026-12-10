@@ -271,7 +271,7 @@ last_updated: 2026-12-10
           <li><strong>Teaching.</strong> Study groups, workshops and talks, including my own on LLM internals and production ML.</li>
           <li><strong>Structure.</strong> Teams, work divisions, speaker outreach and events, so the community runs on systems and not on any one person.</li>
         </ul>
-        <p class="hp-comm-end">The aim is a culture built on rigour and long-term skill rather than short-term hype, and a place where I learn how to lead people. <a href="{{ site.baseurl }}/about/#journey">More on the About page →</a></p>
+        <p class="hp-comm-end">The aim was a culture built on rigour and long-term skill rather than short-term hype, and a place where I learnt how to lead people. <a href="{{ site.baseurl }}/about/#journey">More on the About page →</a></p>
       </div>
     </div>
   </div>

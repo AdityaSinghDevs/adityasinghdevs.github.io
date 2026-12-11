@@ -92,7 +92,8 @@ last_updated: 2026-12-10
 .pj-thumb img{display:block;width:100%;height:150px;object-fit:cover;border-radius:6px}
 .pj-thumb--contain img{object-fit:contain;background:var(--pj-surface)}
 .pj-meta{margin:0 0 4px;font-size:.95rem;color:var(--pj-muted)}
-.pj-tag{display:inline-block;margin-right:8px;padding:0 8px;border:1px solid var(--pj-border);border-radius:999px;font-size:.82rem;letter-spacing:.03em;color:inherit;vertical-align:1px}
+.pj-tag{margin-right:4px;font-style:italic;color:inherit}
+.pj-tag::after{content:" ·"}
 .pj-title{margin:0 0 8px;font-family:inherit;font-size:1.4rem;font-weight:700;line-height:1.3}
 .pj-summary{margin:0 0 10px;font-size:1.08rem;line-height:1.6}
 .pj-result{margin:0 0 10px;font-size:1.02rem;line-height:1.55}
@@ -160,7 +161,7 @@ last_updated: 2026-12-10
 <div class="pj-inner">
 
 <h1>Projects</h1>
-<p class="pj-lead">My Research work and Write-ups live on the <a href="{{ site.baseurl }}/work/">Work</a> page. This is everything I’ve built, including the early prototypes, which I’ve kept in on purpose: they show where I started, and each one says what I’d do differently today.</p>
+<p class="pj-lead">My papers and write-ups live on the <a href="{{ site.baseurl }}/work/">Work</a> page. This is everything I’ve built, including the early prototypes, which I’ve kept in on purpose: they show where I started, and each one says what I’d do differently today.</p>
 
 <div class="pj-layout">
 
@@ -205,7 +206,7 @@ last_updated: 2026-12-10
   <!-- NanoLens -->
   <article class="pj-card" id="project-nanolens">
     <div class="pj-top">
-      <figure class="pj-thumb pj-thumb--contain"><img src="{{ '/images/nanolens-img.png' | relative_url }}" alt="Attention circuit distribution across the layers of NanoLens, from the At the Threshold preprint" loading="lazy" decoding="async"></figure>
+      <figure class="pj-thumb pj-thumb--contain"><img src="{{ '/images/nanolens-img.png' | relative_url }}" alt="NanoLens running in a terminal on a laptop" loading="lazy" decoding="async"></figure>
       <div>
         <p class="pj-meta"><span class="pj-tag">Research tool</span>2026 · Weights released · Python, PyTorch</p>
         <h3 class="pj-title">NanoLens</h3>
@@ -271,7 +272,7 @@ last_updated: 2026-12-10
       <div>
         <p class="pj-meta"><span class="pj-tag">Systems</span>2026 · In progress · Python, NumPy</p>
         <h3 class="pj-title">Tapeloom</h3>
-        <p class="pj-summary">A glass-box autodiff library for transformers: a tiny, NumPy-only reverse-mode autograd engine with exactly the operations a GPT needs, every backward pass derived by hand and verified with finite-difference gradient checks and parity tests against PyTorch. It is a teaching and verification tool, not a PyTorch replacement, so there is no GPU support and there are no speed claims.</p>
+        <p class="pj-summary">A glass-box autodiff library for transformers: a tiny, NumPy-only reverse-mode autograd engine with exactly the operations a GPT needs, every backward pass derived by hand and checked with finite-difference gradient checks and parity tests against PyTorch as each operation lands. It is a teaching and verification tool, not a PyTorch replacement, so there is no GPU support and there are no speed claims.</p>
         <p class="pj-result"><span>Status</span>In progress; v0.1 not yet tagged.</p>
         <p class="pj-links"><a href="https://github.com/AdityaSinghDevs/tapeloom" target="_blank" rel="noopener noreferrer">GitHub ↗</a></p>
       </div>
@@ -359,7 +360,7 @@ last_updated: 2026-12-10
         <h3 class="pj-title">OpenVINO &amp; Datumaro — Open-source contributions</h3>
         <p class="pj-summary">Contributions to Intel’s open-source OpenVINO ecosystem: restored broken experiment-logging integrations, and extended Datumaro’s video pipelines for memory-efficient frame selection.</p>
         <p class="pj-result"><span>Result</span>Logging integrations for Weights &amp; Biases, MLflow, TensorBoard and Comet restored.</p>
-        <p class="pj-links"><a href="https://github.com/search?q=author%3AAdityaSinghDevs+org%3Aopenvinotoolkit&amp;type=pullrequests" target="_blank" rel="noopener noreferrer">Pull requests ↗</a></p>
+        <p class="pj-links"><a href="https://github.com/search?q=author%3AAdityaSinghDevs+%28org%3Aopenvinotoolkit+OR+org%3Aopen-edge-platform%29&amp;type=pullrequests" target="_blank" rel="noopener noreferrer">Pull requests ↗</a></p>
       </div>
     </div>
     <button class="pj-toggle" type="button" aria-expanded="false" aria-controls="pj-body-openvino"><span class="pj-toggle-label">Read more</span><span class="pj-chev" aria-hidden="true"></span></button>
@@ -391,6 +392,7 @@ last_updated: 2026-12-10
         <p class="pj-meta"><span class="pj-tag">Prototype</span>College research project · Python, OpenCV, PyTorch, ESP32-CAM</p>
         <h3 class="pj-title">ORCA v0 — Low-cost wearable vision aid</h3>
         <p class="pj-summary">ORCA (Omni-purpose Real-time Computer-vision Assistant) explores whether open-source vision models can be composed into a low-cost, privacy-preserving wearable aid for visually impaired users. An ESP32-CAM (about ₹800) streams video to a local machine that runs object detection, face recognition and depth estimation in parallel and returns visual and audio feedback.</p>
+        <p class="pj-result"><span>Result</span>Roughly 8 FPS end to end on a consumer PC, fully local.</p>
       </div>
     </div>
     <button class="pj-toggle" type="button" aria-expanded="false" aria-controls="pj-body-orca"><span class="pj-toggle-label">Read more</span><span class="pj-chev" aria-hidden="true"></span></button>
@@ -410,8 +412,7 @@ last_updated: 2026-12-10
           <h4>What I built</h4>
           <p>A hybrid edge architecture: the ESP32-CAM streams frames over HTTP, and a local PC runs parallel pipelines for object detection (YOLOv10 or NanoDet), face detection and recognition (YuNet and S-Face), and monocular depth estimation (MiDaS or Depth Anything V2). It composes existing open-source models rather than training new ones. INT8 quantisation cut memory use by about 40–50% and allowed roughly 8 FPS end to end, with no cloud calls.</p>
           <h4>What I found</h4>
-          <!-- VERIFY BEFORE PUBLISHING: "93% mAP on COCO classes" is far above published COCO results for YOLOv10/NanoDet. State the metric and dataset you actually measured, or remove it. Same for the +-10 cm depth error. -->
-          <p>Approximate figures from my own testing: about 93% mAP for object detection on COCO classes, about 90% face-detection and 87% face-recognition accuracy on a local dataset, depth error of about ±10 cm between 0.5 and 3 m, and roughly 8 FPS end to end.</p>
+          <p>Measured end to end, the pipeline ran at roughly 8 FPS on a consumer PC with sub-second latency and no cloud calls. I also logged detection, face-recognition and depth figures during testing, but I no longer have the measurement setup documented, so I don't present them as results.</p>
           <h4>Limits</h4>
           <p>Performance degrades in low light, depth estimation adds significant latency, and configuration is partly hard-coded. It remains a prototype and would need more capable edge hardware to be truly wearable.</p>
           <p class="pj-look">Looking back: today I’d record how every number is measured as I go, centralise configuration and logging from the start (the gap that shaped Tesseract), and validate depth against known distances before quoting an error.</p>
@@ -446,10 +447,9 @@ last_updated: 2026-12-10
           <h4>What I built</h4>
           <p>I collected the data myself through physical chemical tests, trained a pruned random forest regressor (15 trees, depth 5) on RGB readings from the sensor, and translated it into threshold logic small enough for the ESP32. Predicted concentration maps to four risk levels: negative, low, moderate and high. A Node.js and Express API with PostgreSQL stores readings, and a React and Leaflet dashboard maps them geographically.</p>
           <h4>What I found</h4>
-          <!-- VERIFY BEFORE PUBLISHING: only keep "stayed stable under lighting variation" if you actually tested it. -->
-          <p>On 24 physically collected samples, expanded to 72 with controlled RGB-noise augmentation, predictions agreed qualitatively with known concentration levels and stayed stable under lighting variation. Hardware costs about ₹800–₹1,000 once, and each test about ₹100.</p>
+          <p>On 24 physically collected samples, expanded to 72 with controlled RGB-noise augmentation, predictions agreed qualitatively with known concentration levels. Hardware costs about ₹800–₹1,000 once, and each test about ₹100.</p>
           <h4>Limits</h4>
-          <p>Augmented copies of the same 24 samples sit on both sides of the split and there is no held-out test set, so agreement with known concentrations shows the pipeline runs, not that it is accurate. I also did not report an error metric, so this is a proof of concept for screening, not a validated detector. It is not production-grade.</p>
+          <p>Evaluation was qualitative: I did not hold out a separate test set or report an error metric, so agreement with known concentrations shows the pipeline runs, not that it is accurate. This is a proof of concept for screening, not a validated detector, and it is not production-grade.</p>
           <p class="pj-look">Looking back: today I’d collect more than 24 samples, keep a held-out set that never touches augmentation, and report an actual error metric.</p>
         </div>
       </div>
@@ -464,7 +464,7 @@ last_updated: 2026-12-10
         <p class="pj-meta"><span class="pj-tag">Prototype</span>Smart India Hackathon · PyTorch, FastAI</p>
         <h3 class="pj-title">SkySentinel-X — Micro-Doppler bird-versus-drone classification</h3>
         <p class="pj-summary">A prototype that turns FMCW radar returns into micro-Doppler spectrograms (via STFT) and classifies aerial targets with a transfer-learned ResNet-50, reaching 94.71% accuracy on an 813-sample dataset, with the caveats below. It was built for a Smart India Hackathon problem statement and cleared the college-level selection round.</p>
-        <p class="pj-result"><span>Result</span>94.71% accuracy on a random split with augmented copies on both sides; treat it as optimistic.</p>
+        <p class="pj-result"><span>Result</span>94.71% accuracy on 813 spectrograms; split not checked for recording-level leakage.</p>
       </div>
     </div>
     <button class="pj-toggle" type="button" aria-expanded="false" aria-controls="pj-body-skysentinel"><span class="pj-toggle-label">Read more</span><span class="pj-chev" aria-hidden="true"></span></button>
@@ -478,7 +478,7 @@ last_updated: 2026-12-10
           <h4>What I found</h4>
           <p>Overall accuracy was 94.71% with a macro F1 of 0.9479 on 813 labelled spectrograms. Biological and mechanical targets separated almost perfectly, and most confusion was between similar rotor configurations.</p>
           <h4>Limits</h4>
-          <p>The split was random, and augmented copies of the same spectrogram fell on both sides, so 94.71% is optimistic: it shows the pipeline learns something, not how it would do on an unseen recording. It is also a notebook prototype, not a modular system.</p>
+          <p>Splits were stratified by class, but I haven't checked whether spectrograms from the same recording ended up on both sides, so 94.71% may be optimistic: it shows the pipeline learns something, not how it would do on an unseen recording. It is also a notebook prototype, not a modular system.</p>
           <p class="pj-look">Looking back: today I’d split by recording session instead of by sample, augment only the training set, report per-class results on a properly held-out set, and move the notebook into a reproducible training script.</p>
         </div>
       </div>

@@ -3,19 +3,44 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>{% if page.title %}{{ page.title | escape }}{% else %}Aditya Pratap Singh | AI Engineer | LLM Systems & Research{% endif %}</title>
-  <meta name="description" content="{% if page.description %}{{ page.description | escape }}{% else %}Research-oriented AI engineering undergraduate focused on LLM systems, RAG, model compression, and production-grade ML pipelines.{% endif %}">
+  <title>{% if page.title %}{{ page.title | escape }}{% else %}{{ site.title | escape }}{% endif %}</title>
+  <meta name="description" content="{% if page.description %}{{ page.description | escape }}{% else %}{{ site.description | escape }}{% endif %}">
   <link rel="stylesheet" href="{{ "/assets/main.css" | relative_url }}">
   {% if page.custom_css %}
   <link rel="stylesheet" href="{{ site.baseurl }}/{{ page.custom_css }}">
   {% endif %}
-  <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">
+  <link rel="canonical" href="{{ page.url | replace:'index.html','' | absolute_url }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Cormorant:ital,wght@0,600;0,700;1,600;1,700&family=MedievalSharp&display=swap" rel="stylesheet">
   <link rel="shortcut icon" type ="image/png" href="{{ '/images/favicon_red.png' | relative_url }}">
   <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css">
   <link rel="stylesheet" href="https://cdn.rawgit.com/jpswalsh/academicons/master/css/academicons.min.css">
+
+  {% if site.github %}
+  <link rel="me" href="{{ site.github }}" title="GitHub">
+  {% endif %}
+  {% if site.linkedin %}
+  <link rel="me" href="{{ site.linkedin }}" title="LinkedIn">
+  {% endif %}
+  {% if site.twitter %}
+  <link rel="me" href="{{ site.twitter }}" title="X/Twitter">
+  {% endif %}
+  {% if site.orcid %}
+  <link rel="me" href="{{ site.orcid }}" title="ORCID">
+  {% endif %}
+  {% if site.google_scholar %}
+  <link rel="me" href="{{ site.google_scholar }}" title="Google Scholar">
+  {% endif %}
+  {% if site.huggingface %}
+  <link rel="me" href="{{ site.huggingface }}" title="Hugging Face">
+  {% endif %}
+  {% if site.zenodo %}
+  <link rel="me" href="{{ site.zenodo }}" title="Zenodo">
+  {% endif %}
+  {% if site.towards_ai %}
+  <link rel="me" href="{{ site.towards_ai }}" title="Towards AI">
+  {% endif %}
 
   <link rel="preconnect" href="https://player.vimeo.com">
   <link rel="preconnect" href="https://i.vimeocdn.com">
@@ -48,19 +73,50 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Aditya Pratap Singh",
-  "url": "https://adityasinghdevs.github.io",
-  "sameAs": [
-    "https://github.com/AdityaSinghDevs",
-    "https://www.linkedin.com/in/aditya-pratap-singh25/",
-    "https://twitter.com/adityapsingh"
-  ],
-  "jobTitle": "AI Engineering Undergraduate",
-  "affiliation": {
-    "@type": "Organization",
-    "name": "Advait AI Community"
-  }
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://adityasinghdevs.github.io/#person",
+      "name": "Aditya Pratap Singh",
+      "url": "https://adityasinghdevs.github.io",
+      "jobTitle": "AI Researcher and Engineer",
+      "description": "{{ site.description | escape }}",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Vivekananda Institute of Professional Studies - Technical Campus, GGSIPU"
+      },
+      "knowsAbout": [
+        "mechanistic interpretability",
+        "large language models",
+        "transformer interpretability",
+        "machine learning",
+        "natural language processing",
+        "AI engineering"
+      ],
+      "sameAs": [
+        {% if site.github %}"{{ site.github }}"{% unless site.linkedin or site.twitter or site.orcid or site.google_scholar or site.huggingface or site.zenodo %},{% endunless %}{% endif %}
+        {% if site.linkedin %}"{{ site.linkedin }}"{% unless site.twitter or site.orcid or site.google_scholar or site.huggingface or site.zenodo %},{% endunless %}{% endif %}
+        {% if site.twitter %}"{{ site.twitter }}"{% unless site.orcid or site.google_scholar or site.huggingface or site.zenodo %},{% endunless %}{% endif %}
+        {% if site.orcid %}"{{ site.orcid }}"{% unless site.google_scholar or site.huggingface or site.zenodo %},{% endunless %}{% endif %}
+        {% if site.google_scholar %}"{{ site.google_scholar }}"{% unless site.huggingface or site.zenodo %},{% endunless %}{% endif %}
+        {% if site.huggingface %}"{{ site.huggingface }}"{% unless site.zenodo %},{% endunless %}{% endif %}
+        {% if site.zenodo %}"{{ site.zenodo }}"{% endif %}
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://adityasinghdevs.github.io/#website",
+      "url": "https://adityasinghdevs.github.io",
+      "name": "{{ site.title | escape }}",
+      "description": "{{ site.description | escape }}",
+      "publisher": {
+        "@id": "https://adityasinghdevs.github.io/#person"
+      },
+      "author": {
+        "@id": "https://adityasinghdevs.github.io/#person"
+      }
+    }
+  ]
 }
 </script>
 

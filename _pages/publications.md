@@ -9,6 +9,27 @@ redirect_from:
   - /talks/
 ---
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://adityasinghdevs.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Publications",
+      "item": "https://adityasinghdevs.github.io/publications/"
+    }
+  ]
+}
+</script>
+
 {::nomarkdown}
 <style>
 .pb-page{

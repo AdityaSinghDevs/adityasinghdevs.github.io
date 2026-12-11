@@ -11,7 +11,63 @@ accent_color: "#0e6b5c"
 accent_soft: "#e3f0ec"
 custom_css: "_work/css/proteus.css"
 permalink: /work/proteus.html
+description: "Proteus: Does Suppressing Verbalized Evaluation-Awareness Remove the Underlying Belief? A research write-up by Aditya Pratap Singh testing whether activation steering removes evaluation awareness in language models."
 ---
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://adityasinghdevs.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Work",
+      "item": "https://adityasinghdevs.github.io/work/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Proteus",
+      "item": "https://adityasinghdevs.github.io/work/proteus.html"
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Proteus: Does Suppressing Verbalized Evaluation-Awareness Remove the Underlying Belief?",
+  "description": "Does a model's internal representation of 'I am being evaluated' survive once activation steering stops it from saying so? Using Qwen2.5-7B-Instruct, the write-up finds a real suppression effect on held-out items.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://adityasinghdevs.github.io/#person",
+    "name": "Aditya Pratap Singh"
+  },
+  "datePublished": "2026-09-01",
+  "url": "https://adityasinghdevs.github.io/work/proteus.html",
+  "inLanguage": "en",
+  "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://adityasinghdevs.github.io/#website"
+  },
+  "keywords": [
+    "evaluation awareness",
+    "activation steering",
+    "language models",
+    "mechanistic interpretability",
+    "LLM safety"
+  ]
+}
+</script>
 
 {::nomarkdown}
 <div class="wrap">

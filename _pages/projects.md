@@ -7,6 +7,83 @@ permalink: /projects/
 last_updated: 2026-12-10
 ---
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://adityasinghdevs.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Projects",
+      "item": "https://adityasinghdevs.github.io/projects/"
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Projects by Aditya Pratap Singh",
+  "description": "Research tools, systems and open-source contributions by Aditya Pratap Singh, from mechanistic interpretability tooling to ML inference systems.",
+  "url": "https://adityasinghdevs.github.io/projects/",
+  "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://adityasinghdevs.github.io/#website"
+  },
+  "hasPart": [
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "NanoLens",
+      "description": "A glass-box interpretability tool for character-level transformers: inspect hidden states, attention patterns, and update norms layer by layer.",
+      "codeRepository": "https://github.com/AdityaSinghDevs/nanolens",
+      "programmingLanguage": "Python",
+      "author": {
+        "@id": "https://adityasinghdevs.github.io/#person"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Tapeloom",
+      "description": "A glass-box autodiff library for transformers: a tiny, NumPy-only reverse-mode autograd engine with exactly the operations a GPT needs.",
+      "codeRepository": "https://github.com/AdityaSinghDevs/tapeloom",
+      "programmingLanguage": "Python",
+      "author": {
+        "@id": "https://adityasinghdevs.github.io/#person"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Tesseract",
+      "description": "A text-to-3D inference system: a production-grade pipeline wrapping Shape-E with FastAPI, benchmarked for latency and memory use.",
+      "codeRepository": "https://github.com/AdityaSinghDevs/tesseract",
+      "programmingLanguage": "Python",
+      "author": {
+        "@id": "https://adityasinghdevs.github.io/#person"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Reddit-Persona",
+      "description": "A system that extracts structured persona profiles from Reddit activity using LLaMA-3.3-70B via Groq, with a Streamlit interface.",
+      "codeRepository": "https://github.com/AdityaSinghDevs/Reddit-Persona",
+      "programmingLanguage": "Python",
+      "author": {
+        "@id": "https://adityasinghdevs.github.io/#person"
+      }
+    }
+  ]
+}
+</script>
+
 {::nomarkdown}
 <!--
   HOW TO ADD A PROJECT

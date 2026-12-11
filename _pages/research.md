@@ -1,9 +1,13 @@
 ---
 title: "Research"
 layout: gridlay
+description: "TODO: Remove noindex when content is real. Placeholder research page for Aditya Pratap Singh."
 sitemap: false
 permalink: /research/
 ---
+
+<!-- TODO: remove noindex when content is real -->
+<meta name="robots" content="noindex, follow">
 
 <style>
 img{

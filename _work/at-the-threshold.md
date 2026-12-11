@@ -10,7 +10,64 @@ accent_color: "#b5560c"
 accent_soft: "#f5e6d8"
 custom_css: "_work/css/at-the-threshold.css"
 permalink: /work/at-the-threshold.html
+description: "At the Threshold: Tracing Computational Hierarchy through Convergent Evidence in a Small Transformer by Aditya Pratap Singh. A mechanistic interpretability paper analyzing attention head circuits and computational thresholds in a 25M-parameter transformer."
 ---
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://adityasinghdevs.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Work",
+      "item": "https://adityasinghdevs.github.io/work/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "At the Threshold",
+      "item": "https://adityasinghdevs.github.io/work/at-the-threshold.html"
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "At the Threshold: Tracing Computational Hierarchy through Convergent Evidence in a Small Transformer",
+  "description": "All 64 attention heads of a 25M-parameter, character-level transformer are sorted into six circuit types, and a Behavioral Complexity Index and Shannon entropy summarise how head roles change with depth.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://adityasinghdevs.github.io/#person",
+    "name": "Aditya Pratap Singh"
+  },
+  "datePublished": "2026-08-01",
+  "url": "https://adityasinghdevs.github.io/work/at-the-threshold.html",
+  "inLanguage": "en",
+  "identifier": "https://doi.org/10.5281/zenodo.21812447",
+  "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://adityasinghdevs.github.io/#website"
+  },
+  "keywords": [
+    "mechanistic interpretability",
+    "transformer",
+    "attention heads",
+    "computational hierarchy",
+    "neural networks"
+  ]
+}
+</script>
 
 {::nomarkdown}
 <div class="wrap">

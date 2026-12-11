@@ -1,9 +1,13 @@
 ---
 title: "Blogs"
 layout: default
+description: "Blog posts and articles by Aditya Pratap Singh on AI engineering and machine learning systems."
 sitemap: false
 permalink: /blogs/
 ---
+
+<!-- TODO: remove noindex when content is real -->
+<meta name="robots" content="noindex, follow">
 
 {::nomarkdown}
 <div class="blogs-feed">

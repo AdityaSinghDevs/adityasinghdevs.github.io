@@ -7,6 +7,27 @@ permalink: /about/
 last_updated: 2026-12-10
 ---
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://adityasinghdevs.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "About",
+      "item": "https://adityasinghdevs.github.io/about/"
+    }
+  ]
+}
+</script>
+
 {::nomarkdown}
 <style>
 .ap-page{

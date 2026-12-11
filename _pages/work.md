@@ -1,6 +1,7 @@
 ---
 title: "Work"
 layout: default
+description: "Aditya Pratap Singh's research write-ups and web versions of papers on mechanistic interpretability and LLM evaluation awareness."
 sitemap: false
 permalink: /work/
 ---

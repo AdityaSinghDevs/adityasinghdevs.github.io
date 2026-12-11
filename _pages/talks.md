@@ -1,9 +1,13 @@
 ---
 title: "Talks"
 layout: gridlay
+description: "TODO: Remove noindex when content is real. Placeholder talks page for Aditya Pratap Singh."
 sitemap: false
 permalink: /talks/
 ---
+
+<!-- TODO: remove noindex when content is real -->
+<meta name="robots" content="noindex, follow">
 
 <style>
 .btn{

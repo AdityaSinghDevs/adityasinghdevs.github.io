@@ -3,7 +3,7 @@ title: Aditya Pratap Singh
 email: adityasingh.devs@gmail.com
 description: "Aditya Pratap Singh is an AI researcher and engineer working on mechanistic interpretability and large language models: papers, tools and projects."
 baseurl: ""
-url: https://adityasinghdevs.github.io
+url: "https://adityasinghdevs.github.io"
 lang: en
 
 # Social and verification (fill in verification tokens manually)

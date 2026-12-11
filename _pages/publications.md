@@ -237,7 +237,7 @@ redirect_from:
     <li class="pb-item" id="mirror-not-mask">
       <div class="pb-pills">
         <span class="pb-pill pb-pill--type">Manuscript</span>
-        <span class="pb-pill">In preparation for submission</span>
+        <span class="pb-pill">Under submission</span>
         <span class="pb-date">2026</span>
       </div>
       <h3 class="pb-title">Mirror, Not Mask: Testing Whether Persona Self-Report Tracks Its Own Activation Geometry</h3>

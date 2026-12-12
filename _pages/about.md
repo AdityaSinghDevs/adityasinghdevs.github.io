@@ -1,6 +1,6 @@
 ---
 title: "About Aditya Pratap Singh | Mechanistic Interpretability Researcher"
-description: "About Aditya Pratap Singh: from physics and philosophy to mechanistic interpretability research on LLMs, AI personas and consciousness. Open to internships."
+description: "About Aditya Pratap Singh: from physics and philosophy to mechanistic interpretability research on LLMs, AI personas and evaluation awareness. Open to internships."
 layout: gridlay
 sitemap: true
 permalink: /about/

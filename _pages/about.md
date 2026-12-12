@@ -1,6 +1,6 @@
 ---
-title: "About | Aditya Pratap Singh"
-description: "Final-year AI & Data Science student working on mechanistic interpretability of persona, identity and evaluation awareness in language models. Open to research and AI engineering internships."
+title: "About Aditya Pratap Singh | Mechanistic Interpretability Researcher"
+description: "About Aditya Pratap Singh: from physics and philosophy to mechanistic interpretability research on LLMs, AI personas and consciousness. Open to internships."
 layout: gridlay
 sitemap: true
 permalink: /about/

@@ -6,6 +6,15 @@ baseurl: ""
 url: "https://adityasinghdevs.github.io"
 lang: en
 
+# Author
+author:
+  name: Aditya Pratap Singh
+  github: https://github.com/AdityaSinghDevs
+  linkedin: https://www.linkedin.com/in/aditya-pratap-singh25/
+  twitter: https://x.com/AdityaDunksDev
+  zenodo: https://doi.org/10.5281/zenodo.21812447
+  towards_ai: https://pub.towardsai.net/treating-ml-inference-as-a-system-not-a-function-call-0935e9781931
+
 # Social and verification (fill in verification tokens manually)
 google_site_verification: OZG6RLFiWHGdYT7mE2euDqVvu1SvNOBd7PZL2JZxKa4
 bing_site_verification: 3C67EE886C15FC6A8A4D44A2065BFCC9

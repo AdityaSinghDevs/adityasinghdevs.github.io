@@ -11,7 +11,7 @@ accent_color: "#0e6b5c"
 accent_soft: "#e3f0ec"
 custom_css: "_work/css/proteus.css"
 permalink: /work/proteus.html
-description: "Proteus: Does Suppressing Verbalized Evaluation-Awareness Remove the Underlying Belief? A research write-up by Aditya Pratap Singh testing whether activation steering removes evaluation awareness in language models."
+description: "Proteus: can a language model hide that it knows it is being tested? A 20-hour mech interp study of evaluation awareness using activation steering and probing."
 ---
 
 <script type="application/ld+json">

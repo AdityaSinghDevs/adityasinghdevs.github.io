@@ -1,7 +1,7 @@
 ---
 layout: default
-title: Publications | Aditya Pratap Singh
-description: Preprints, manuscripts, write-ups and talks by Aditya Pratap Singh on mechanistic interpretability, persona representations and evaluation awareness in language models.
+title: "Publications | Aditya Pratap Singh"
+description: "Publications by Aditya Pratap Singh: preprints, manuscripts, write-ups and talks on mechanistic interpretability and LLMs, each with its status stated plainly."
 sitemap: true
 permalink: /publications/
 last_updated: 2026-12-11

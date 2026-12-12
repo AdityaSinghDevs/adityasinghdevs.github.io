@@ -10,7 +10,7 @@ accent_color: "#b5560c"
 accent_soft: "#f5e6d8"
 custom_css: "_work/css/at-the-threshold.css"
 permalink: /work/at-the-threshold.html
-description: "At the Threshold: Tracing Computational Hierarchy through Convergent Evidence in a Small Transformer by Aditya Pratap Singh. A mechanistic interpretability paper analyzing attention head circuits and computational thresholds in a 25M-parameter transformer."
+description: "At the Threshold: tracing computational hierarchy in a 25M-parameter transformer through convergent evidence from attention heads and hidden states."
 ---
 
 <script type="application/ld+json">

@@ -1,8 +1,8 @@
 ---
-title: "Work"
+title: "Research & Papers | Aditya Pratap Singh"
 layout: default
-description: "Aditya Pratap Singh's research write-ups and web versions of papers on mechanistic interpretability and LLM evaluation awareness."
-sitemap: false
+description: "Research by Aditya Pratap Singh: Proteus on evaluation awareness and activation steering, and At the Threshold on attention circuits in a small transformer."
+sitemap: true
 permalink: /work/
 ---
 

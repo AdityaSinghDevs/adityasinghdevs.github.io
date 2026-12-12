@@ -1,8 +1,8 @@
 ---
-title: "Blogs"
+title: "Blog | Aditya Pratap Singh: ML Systems, LLMs & Interpretability"
 layout: default
-description: "Blog posts and articles by Aditya Pratap Singh on AI engineering and machine learning systems."
-sitemap: false
+description: "Articles and notes by Aditya Pratap Singh on ML inference as a system, transformer attention patterns, LLMs and mechanistic interpretability."
+sitemap: true
 permalink: /blogs/
 ---
 

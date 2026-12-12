@@ -1,7 +1,7 @@
 ---
 layout: default
-title: Projects | Aditya Pratap Singh
-description: Research tools, systems and open-source contributions by Aditya Pratap Singh, from mechanistic interpretability tooling to ML inference systems, with early prototypes kept in on purpose.
+title: "Projects | Aditya Pratap Singh: LLM, ML Systems & Interpretability Tools"
+description: "Projects by Aditya Pratap Singh: NanoLens, Tesseract, Mimir and more, from mech interp research tools to ML systems and open source, early prototypes included."
 sitemap: true
 permalink: /projects/
 last_updated: 2026-12-10

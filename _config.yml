@@ -67,6 +67,10 @@ include:
   - _pages
   - _work
 
+exclude:
+  - _pages/abt2222.md
+  - _pages/home-old.md
+
 # Conversion
 markdown: kramdown
 highlighter: rouge

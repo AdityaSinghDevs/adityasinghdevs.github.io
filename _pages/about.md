@@ -331,7 +331,7 @@ last_updated: 2026-12-10
   "sameAs": [
     "https://www.linkedin.com/in/aditya-pratap-singh25/",
     "https://github.com/AdityaSinghDevs",
-    "https://x.com/AdityaDunksDev"
+    "https://x.com/emberveils"
   ]
 }
 </script>

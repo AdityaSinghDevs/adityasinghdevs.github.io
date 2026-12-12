@@ -6,7 +6,7 @@ date: 2026-09-01
 tag: "INDEPENDENT RESEARCH"
 tag_color: "#0e6b5c"
 author: "Aditya Pratap Singh"
-context_note: "15 hours of research + 4 to 5 hours of writeup, done as an application project for MATS 2026 Winter, under Neel Nanda"
+context_note: "15 hours of research + 4 to 5 hours of writeup, done as an application project for the MATS 2026 Winter program (Neel Nanda's stream)"
 accent_color: "#0e6b5c"
 accent_soft: "#e3f0ec"
 custom_css: "_work/css/proteus.css"
